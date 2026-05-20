@@ -1,0 +1,13 @@
+# Model-specific output directories (generated per-run)
+output/*/
+
+# Keep templates
+!output/*-TEMPLATE.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code workspace
+.vscode/
+*.code-workspace

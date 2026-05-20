@@ -1,0 +1,52 @@
+{
+  "model": "",
+  "workspace": "",
+  "connectionType": "",
+  "currentStep": 0,
+  "steps": {
+    "1_connect": "pending",
+    "2_intake": "pending",
+    "3_profile": "pending",
+    "4_audit": "pending",
+    "5_remediate": "pending",
+    "6_generate": "pending",
+    "7_validate": "pending",
+    "8_deliver": "pending"
+  },
+  "intake": {
+    "audience": "",
+    "scope_exclusions": [],
+    "current_fiscal_year": null,
+    "year_type": "fiscal",
+    "common_questions": [],
+    "known_caveats": [],
+    "stakeholder_filters": [],
+    "presentation_preference": "aggregate"
+  },
+  "audit_summary": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "measures_no_desc": 0,
+    "columns_no_desc": 0,
+    "tables_no_desc": 0
+  },
+  "remediation": {
+    "planned": 0,
+    "succeeded": 0,
+    "failed": 0,
+    "skipped": false
+  },
+  "validation": {
+    "references_checked": 0,
+    "passed": 0,
+    "failed": 0,
+    "auto_corrected": 0
+  },
+  "errors": [],
+  "timestamps": {
+    "started": "",
+    "last_updated": "",
+    "completed": ""
+  }
+}
