@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "powerbi-model": {
+      "url": "http://localhost:65323"
+    }
+  }
+}
